@@ -1,4 +1,4 @@
-It is a port of [utokusa/OS-251](https://github.com/utokusa/OS-251) to [Audio Plugins For Android](https://github.com/atsushieno/aap-core), using [aap-juce](https://github.com/atsushieno/aap-juce).
+It is a port of [utokusa/OS-251](https://github.com/utokusa/OS-251) to [AOSP Audio Plugins](https://github.com/atsushieno/aap-core), using [aap-juce](https://github.com/atsushieno/aap-juce).
 
 ![OS251 standalone](docs/images/os-251-standalone.png)
 ![OS251 on aaphostsample](docs/images/os-251-aaphostsample.png)
